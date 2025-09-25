@@ -1,0 +1,426 @@
+{
+  "respons_dato_tid": "2025-09-24T13:15:09.343+05:30",
+  "versjon": "1.6",
+  "regjeringsmedlemmer_liste": [
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.359+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Støre",
+      "foedselsdato": "1960-08-25T03:30:00+05:30",
+      "fornavn": "Jonas Gahr",
+      "id": "JGS",
+      "kjoenn": 2,
+      "departement": "Statsministerens kontor",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 1,
+      "tittel": "Statsminister",
+      "verv": "Statsminister"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.39+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Vestre",
+      "foedselsdato": "1986-10-09T03:30:00+05:30",
+      "fornavn": "Jan Christian",
+      "id": "JANVES",
+      "kjoenn": 2,
+      "departement": "Helse- og omsorgsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 2,
+      "tittel": "Helse- og omsorgsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.39+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Stoltenberg",
+      "foedselsdato": "1959-03-16T04:30:00+05:30",
+      "fornavn": "Jens",
+      "id": "JES",
+      "kjoenn": 2,
+      "departement": "Finansdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 3,
+      "tittel": "Finansminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.39+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Eide",
+      "foedselsdato": "1964-05-01T03:30:00+05:30",
+      "fornavn": "Espen Barth",
+      "id": "EBE",
+      "kjoenn": 2,
+      "departement": "Utenriksdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 4,
+      "tittel": "Utenriksminister",
+      "verv": "Utenriksminister"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.437+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Nygård",
+      "foedselsdato": "1973-01-02T04:30:00+05:30",
+      "fornavn": "Jon-Ivar",
+      "id": "JONN",
+      "kjoenn": 2,
+      "departement": "Samferdselsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 5,
+      "tittel": "Samferdselsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.437+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Aasland",
+      "foedselsdato": "1965-02-15T04:30:00+05:30",
+      "fornavn": "Terje",
+      "id": "TELA",
+      "kjoenn": 2,
+      "departement": "Energidepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 6,
+      "tittel": "Energiminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.437+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Jaffery",
+      "foedselsdato": "1980-04-02T03:30:00+05:30",
+      "fornavn": "Lubna Boby",
+      "id": "LBF",
+      "kjoenn": 1,
+      "departement": "Kultur- og likestillingsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 7,
+      "tittel": "Kultur- og likestillingsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.437+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Skjæran",
+      "foedselsdato": "1966-05-28T03:30:00+05:30",
+      "fornavn": "Bjørnar",
+      "id": "BJRSKJ",
+      "kjoenn": 2,
+      "departement": "Kommunal- og distriktsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 8,
+      "tittel": "Kommunal- og distriktsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.484+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Tung",
+      "foedselsdato": "1984-01-21T04:30:00+05:30",
+      "fornavn": "Karianne O.",
+      "id": "KAT",
+      "kjoenn": 1,
+      "departement": "Digitaliserings- og forvaltningsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 9,
+      "tittel": "Digitaliserings- og forvaltningsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.484+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Myrseth",
+      "foedselsdato": "1984-07-27T03:30:00+05:30",
+      "fornavn": "Cecilie",
+      "id": "CTM",
+      "kjoenn": 1,
+      "departement": "Nærings- og fiskeridepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 10,
+      "tittel": "Næringsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.531+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Nordtun",
+      "foedselsdato": "1986-06-07T03:30:00+05:30",
+      "fornavn": "Kari Nessa",
+      "id": "KARNOR",
+      "kjoenn": 1,
+      "departement": "Kunnskapsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 11,
+      "tittel": "Kunnskapsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.562+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Eriksen",
+      "foedselsdato": "1992-03-23T04:30:00+05:30",
+      "fornavn": "Andreas Bjelland",
+      "id": "ANDERI",
+      "kjoenn": 2,
+      "departement": "Klima- og miljødepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 12,
+      "tittel": "Klima- og miljøminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.562+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Næss",
+      "foedselsdato": "1974-03-28T04:30:00+05:30",
+      "fornavn": "Marianne Sivertsen",
+      "id": "NSSMAR",
+      "kjoenn": 1,
+      "departement": "Nærings- og fiskeridepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 13,
+      "tittel": "Fiskeri- og havminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.593+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Sandvik",
+      "foedselsdato": "1969-08-31T03:30:00+05:30",
+      "fornavn": "Tore Onshuus",
+      "id": "TORSAN",
+      "kjoenn": 2,
+      "departement": "Forsvarsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 14,
+      "tittel": "Forsvarsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.64+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Aas-Hansen",
+      "foedselsdato": "1970-12-16T04:30:00+05:30",
+      "fornavn": "Astri",
+      "id": "ASTAAS",
+      "kjoenn": 1,
+      "departement": "Justis- og beredskapsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 15,
+      "tittel": "Justis- og beredskapsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.656+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Stenseng",
+      "foedselsdato": "1974-09-04T03:30:00+05:30",
+      "fornavn": "Kjersti",
+      "id": "KJSE",
+      "kjoenn": 1,
+      "departement": "Arbeids- og inkluderingsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 16,
+      "tittel": "Arbeids- og inkluderingsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.687+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Aasland",
+      "foedselsdato": "1978-02-11T04:30:00+05:30",
+      "fornavn": "Sigrun",
+      "id": "SIGAAS",
+      "kjoenn": 1,
+      "departement": "Kunnskapsdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 17,
+      "tittel": "Forsknings- og høyere utdanningsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.687+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Aukrust",
+      "foedselsdato": "1985-02-28T04:30:00+05:30",
+      "fornavn": "Åsmund",
+      "id": "AAUK",
+      "kjoenn": 2,
+      "departement": "Utenriksdepartementet, utviklingssaker",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 18,
+      "tittel": "Utviklingsminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.687+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Vågslid",
+      "foedselsdato": "1986-03-17T04:30:00+05:30",
+      "fornavn": "Lene",
+      "id": "LVA",
+      "kjoenn": 1,
+      "departement": "Barne- og familiedepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 19,
+      "tittel": "Barne- og familieminister",
+      "verv": "Statsråd"
+    },
+    {
+      "respons_dato_tid": "2025-09-24T13:15:09.687+05:30",
+      "versjon": "1.6",
+      "doedsdato": null,
+      "etternavn": "Sandtrøen",
+      "foedselsdato": "1989-02-02T04:30:00+05:30",
+      "fornavn": "Nils Kristen",
+      "id": "NKS",
+      "kjoenn": 2,
+      "departement": "Landbruks- og matdepartementet",
+      "parti": {
+        "respons_dato_tid": "2025-09-24T04:30:09.889+05:30",
+        "versjon": "1.6",
+        "id": "A",
+        "navn": "Arbeiderpartiet",
+        "representert_parti": true
+      },
+      "sortering": 20,
+      "tittel": "Landbruks- og matminister",
+      "verv": "Statsråd"
+    }
+  ]
+}
